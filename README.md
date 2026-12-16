@@ -6,11 +6,10 @@
 - curiosity changes everything.
 - f1/motorsport strongly addicted.
 
-## exp
+## work
 
-- Was a Trainee at [ELCA Vietnam](https://www.elca.ch/)
-- Software Engineering - Web programming Talent at [Viettel Digital Talent](https://tuyendung.viettel.vn/page/page-digitalTalent)
-- Intern at [VTIT-Viettel Software](https://viettelsoftware.com/)
+- Software Engineer at Viettel Software.
+  
 ## skills
 
 - Python, JS, C++, Sql and more
